@@ -1,0 +1,147 @@
+---
+title: "Publications"
+toc: false
+---
+
+```{=html}
+<p class="page-subtitle">Peer-Reviewed Articles, Preprints &amp; Talks</p>
+```
+
+Find my complete publication record on [INSPIRE-HEP](https://inspirehep.net/authors/2838303) and [ORCID](https://orcid.org/0000-0002-1265-5229).
+
+## Journal Articles & Preprints
+
+::: {.pub-item}
+<div class="pub-title">PrimordialPy: A Python library for single-field inflation, primordial black holes, and scalar-induced gravitational waves</div>
+<div class="pub-authors"><strong>Flavio Pineda</strong></div>
+<div class="pub-venue">Preprint (November 2026) · <em>arXiv:2611.05566</em></div>
+<div class="pub-links">
+  <a class="pub-badge" href="https://arxiv.org/abs/2611.05566" target="_blank" rel="noopener">arXiv</a>
+  <a class="pub-badge" href="https://github.com/fpineda94/primordialpy" target="_blank" rel="noopener">GitHub</a>
+</div>
+
+<details class="bibtex">
+<summary>BibTeX</summary>
+```bibtex
+@article{Pineda:2026primordialpy,
+  author        = {Pineda, Flavio},
+  title         = {{PrimordialPy: A Python library for single-field inflation, primordial black holes, and scalar-induced gravitational waves}},
+  eprint        = {2611.05566},
+  archivePrefix = {arXiv},
+  year          = {2026}
+}
+```
+</details>
+:::
+
+::: {.pub-item}
+<div class="pub-title">Large primordial non-Gaussianity from transient turns in Higgs-$R^2$ inflation</div>
+<div class="pub-authors"><strong>Flavio Pineda</strong>, Luis O. Pimentel</div>
+<div class="pub-venue"><em>Journal of Cosmology and Astroparticle Physics</em> (JCAP) <strong>10</strong> (2026) 066</div>
+<div class="pub-links">
+  <a class="pub-badge" href="https://doi.org/10.1088/1475-7516/2026/10/066" target="_blank" rel="noopener">DOI</a>
+  <a class="pub-badge" href="https://arxiv.org/abs/2606.18095" target="_blank" rel="noopener">arXiv</a>
+</div>
+
+<details class="bibtex">
+<summary>BibTeX</summary>
+```bibtex
+@article{Pineda:2026turns,
+  author        = {Pineda, Flavio and Pimentel, Luis O.},
+  title         = {{Large primordial non-Gaussianity from transient turns in Higgs-$R^2$ inflation}},
+  journal       = {JCAP},
+  volume        = {10},
+  pages         = {066},
+  year          = {2026},
+  doi           = {10.1088/1475-7516/2026/10/066},
+  eprint        = {2606.18095},
+  archivePrefix = {arXiv}
+}
+```
+</details>
+:::
+
+::: {.pub-item}
+<div class="pub-title">Isocurvature-induced features in multifield Higgs-$R^2$ inflation</div>
+<div class="pub-authors"><strong>Flavio Pineda</strong>, Luis O. Pimentel</div>
+<div class="pub-venue"><em>Physical Review D</em> (May 2026)</div>
+<div class="pub-links">
+  <a class="pub-badge" href="https://doi.org/10.1103/7p89-qwx9" target="_blank" rel="noopener">DOI</a>
+  <a class="pub-badge" href="https://arxiv.org/abs/2512.14455" target="_blank" rel="noopener">arXiv</a>
+</div>
+
+<details class="bibtex">
+<summary>BibTeX</summary>
+```bibtex
+@article{Pineda:2026isocurvature,
+  author        = {Pineda, Flavio and Pimentel, Luis O.},
+  title         = {{Isocurvature-induced features in multifield Higgs-$R^2$ inflation}},
+  journal       = {Phys. Rev. D},
+  year          = {2026},
+  doi           = {10.1103/7p89-qwx9},
+  eprint        = {2512.14455},
+  archivePrefix = {arXiv}
+}
+```
+</details>
+:::
+
+::: {.pub-item}
+<div class="pub-title">Non-perturbative approach for scalar particle production in Higgs-$R^2$ inflation</div>
+<div class="pub-authors"><strong>Flavio Pineda</strong>, Luis O. Pimentel</div>
+<div class="pub-venue"><em>European Physical Journal C</em> <strong>85</strong>, 731 (2025)</div>
+<div class="pub-links">
+  <a class="pub-badge" href="https://doi.org/10.1140/epjc/s10052-025-14426-0" target="_blank" rel="noopener">DOI</a>
+  <a class="pub-badge" href="https://arxiv.org/abs/2409.09999" target="_blank" rel="noopener">arXiv</a>
+</div>
+
+<details class="bibtex">
+<summary>BibTeX</summary>
+```bibtex
+@article{Pineda:2025nonperturbative,
+  author        = {Pineda, Flavio and Pimentel, Luis O.},
+  title         = {{Non-perturbative approach for scalar particle production in Higgs-$R^2$ inflation}},
+  journal       = {Eur. Phys. J. C},
+  volume        = {85},
+  pages         = {731},
+  year          = {2025},
+  doi           = {10.1140/epjc/s10052-025-14426-0},
+  eprint        = {2409.09999},
+  archivePrefix = {arXiv}
+}
+```
+</details>
+:::
+
+::: {.pub-item}
+<div class="pub-title">Particle creation in some LRS Bianchi I models</div>
+<div class="pub-authors">Luis O. Pimentel, <strong>Flavio Pineda</strong></div>
+<div class="pub-venue"><em>General Relativity and Gravitation</em> <strong>53</strong>, 62 (2021)</div>
+<div class="pub-links">
+  <a class="pub-badge" href="https://doi.org/10.1007/s10714-021-02828-w" target="_blank" rel="noopener">DOI</a>
+</div>
+
+<details class="bibtex">
+<summary>BibTeX</summary>
+```bibtex
+@article{Pimentel:2021bianchi,
+  author  = {Pimentel, Luis O. and Pineda, Flavio},
+  title   = {{Particle creation in some LRS Bianchi I models}},
+  journal = {Gen. Relativ. Gravit.},
+  volume  = {53},
+  pages   = {62},
+  year    = {2021},
+  doi     = {10.1007/s10714-021-02828-w}
+}
+```
+</details>
+:::
+
+## Selected Talks & Seminars
+
+- **Non-perturbative approach for scalar particle production in Higgs-$R^2$ inflation** — *X ComHEP: Colombian Meeting on High Energy Physics*, Universidad de Antioquia, Colombia (December 2025)
+- **Generating primordial features in multifield Higgs-$R^2$ inflation** — *LXVIII National Physics Congress*, Toluca, Mexico (October 2025)
+- **Non-perturbative particle production in Higgs inflation** — *LXVII National Physics Congress*, Chihuahua, Mexico (October 2024)
+- **Particle production in the early universe** (Invited Seminar) — *Cosmology and Relativistic Astrophysics Seminar*, CINVESTAV, Mexico City (September 2024)
+- **Particle production by induced couplings in Higgs inflation** — *XXXII Annual Meeting, Division of Gravitation and Mathematical Physics (SMF)*, Mexico City (April 2024)
+- **Particle creation in some LRS Bianchi-I models** (Invited Talk) — *XXIX Annual Meeting, Division of Gravitation and Mathematical Physics (SMF)*, Online (April 2021)

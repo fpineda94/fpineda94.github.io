@@ -7,16 +7,14 @@ toc: false
 <p class="research-subtitle">Early Universe Cosmology &amp; High-Energy Physics</p>
 ```
 
----
-
 ::: {.project-item}
-::: {.project-grid}
+::: {.project-grid .no-image}
 ::: {.project-text}
 <span class="project-number">01</span>
 
 ### Cosmological Collider Physics & EFT of Inflation
 
-Employing the Effective Field Theory (EFT) of Inflation framework to study heavy particle production. We analyze how massive fields $\sigma$ leave distinct non-Gaussiam signatures in the primordial bispectrum $\mathcal{B}_\zeta(k_1\,,k_2\,,k_3)$, acting as a cosmological particle collider at energy scales up to $H\sim 10^{14}\,\text{GeV}$.
+Employing the Effective Field Theory (EFT) of Inflation framework to study heavy particle production. We analyze how massive fields $\sigma$ leave distinct non-Gaussian signatures in the primordial bispectrum $\mathcal{B}_\zeta(k_1, k_2, k_3)$, acting as a cosmological particle collider at energy scales up to $H \sim 10^{14}\,\text{GeV}$.
 
 ::: {.project-tags}
 [EFT of inflation]{.tag} [Non-Gaussianities]{.tag} [Cosmological Collider]{.tag}
@@ -68,12 +66,12 @@ Using Brownian motion and stochastic formalism in the early Universe to analyze 
 ::: {.project-text}
 <span class="project-number">04</span>
 
-### Multifield inflationary models
+### Multifield Inflationary Models
 
 Investigating non-trivial field space dynamics and quantum field theory effects during inflation with multiple scalar fields. We explore turned trajectories, mass hierarchies, and the generation of isocurvature perturbations, evaluating their impact on primordial non-Gaussianities and observational constraints from CMB data on the tensor-to-scalar ratio $r$.
 
 ::: {.project-tags}
-[Inflation]{.tag} [Higgs]{.tag} [Observational Constraints]{.tag}
+[Inflation]{.tag} [Higgs-R²]{.tag} [Observational Constraints]{.tag}
 :::
 :::
 ::: {.project-image}
@@ -81,3 +79,5 @@ Investigating non-trivial field space dynamics and quantum field theory effects 
 :::
 :::
 :::
+
+For the full list of peer-reviewed articles, preprints, and BibTeX entries, visit the [Publications](publications.qmd) page.

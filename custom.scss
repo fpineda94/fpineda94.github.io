@@ -1,12 +1,14 @@
 /*-- scss:defaults --*/
-$body-bg: #222831;       
-$body-color: #eceff1;   
-$link-color: #00adb5;   
+$body-bg: #222831;
+$body-color: #eceff1;
+$link-color: #00adb5;
 
 $navbar-bg: #1a1e24;
 $navbar-color: $body-color;
+$footer-bg: #1a1e24;
+$footer-fg: #9aa5b4;
 
-/* Tipografía */
+/* Typography */
 $font-family-serif: "Playfair Display", Georgia, serif;
 $font-family-sans-serif: "Inter", system-ui, -apple-system, sans-serif;
 
@@ -23,10 +25,14 @@ h1, h2, h3, h4 {
 
 body {
   font-family: $font-family-sans-serif;
+  line-height: 1.65;
 }
 
-/* ─── Research page ─────────────────────────────────── */
+a {
+  transition: color 0.15s ease;
+}
 
+.page-subtitle,
 .research-subtitle {
   font-family: $font-family-sans-serif;
   font-size: 0.9rem;
@@ -36,6 +42,8 @@ body {
   margin-top: -0.5rem;
   margin-bottom: 1.5rem;
 }
+
+/* ─── Research page ─────────────────────────────────── */
 
 .project-item {
   padding: 2rem 0;
@@ -48,9 +56,13 @@ body {
 
 .project-grid {
   display: grid;
-  grid-template-columns: 1fr 200px;
+  grid-template-columns: 1fr 220px;
   gap: 2rem;
   align-items: start;
+
+  &.no-image {
+    grid-template-columns: 1fr;
+  }
 
   @media (max-width: 768px) {
     grid-template-columns: 1fr;
@@ -63,7 +75,7 @@ body {
 
 .project-text {
   h3 {
-    font-size: 1.15rem;
+    font-size: 1.18rem;
     color: #eceff1;
     margin-top: 0.4rem;
     margin-bottom: 0.6rem;
@@ -71,8 +83,8 @@ body {
   }
 
   p {
-    color: #9aa5b4;
-    font-size: 0.92rem;
+    color: #b0bac5;
+    font-size: 0.94rem;
     line-height: 1.7;
     margin-bottom: 0.75rem;
   }
@@ -91,11 +103,12 @@ body {
     width: 100%;
     border-radius: 6px;
     border: 1px solid #2e3540;
-    opacity: 0.85;
-    transition: opacity 0.2s ease;
+    opacity: 0.88;
+    transition: opacity 0.2s ease, transform 0.2s ease;
 
     &:hover {
       opacity: 1;
+      transform: translateY(-2px);
     }
   }
 }
@@ -111,17 +124,249 @@ body {
 .tag {
   display: inline-block;
   font-family: $font-family-sans-serif;
-  font-size: 0.7rem;
+  font-size: 0.72rem;
   font-weight: 500;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.03em;
   padding: 3px 10px;
   border-radius: 4px;
-  border: 1px solid #2e3540;
-  color: #6b7280;
+  border: 1px solid #39424f;
+  color: #9aa5b4;
   background: transparent;
 
   &.tag-active {
     border-color: #00adb5;
     color: #00adb5;
   }
+}
+
+/* ─── Publications page ─────────────────────────────── */
+
+.pub-item {
+  padding: 1.35rem 0;
+  border-bottom: 1px solid #2e3540;
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.pub-title {
+  font-family: $font-family-serif;
+  font-size: 1.08rem;
+  font-weight: 600;
+  color: #eceff1;
+  margin-bottom: 0.35rem;
+  line-height: 1.4;
+}
+
+.pub-authors {
+  font-size: 0.9rem;
+  color: #b0bac5;
+  margin-bottom: 0.25rem;
+
+  strong {
+    color: #eceff1;
+    font-weight: 600;
+  }
+}
+
+.pub-venue {
+  font-size: 0.86rem;
+  color: #8f9aa8;
+  margin-bottom: 0.65rem;
+
+  em {
+    color: #cfd8e3;
+  }
+}
+
+.pub-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.pub-badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 3px 10px;
+  border-radius: 4px;
+  border: 1px solid #00adb5;
+  color: #00adb5 !important;
+  text-decoration: none !important;
+  transition: background 0.15s ease, color 0.15s ease;
+
+  &:hover {
+    background: #00adb5;
+    color: #1a1e24 !important;
+  }
+}
+
+details.bibtex {
+  margin-top: 0.6rem;
+
+  summary {
+    cursor: pointer;
+    font-size: 0.78rem;
+    color: #9aa5b4;
+    width: fit-content;
+    transition: color 0.15s ease;
+
+    &:hover {
+      color: #00adb5;
+    }
+  }
+
+  pre {
+    margin-top: 0.5rem;
+    background: #1a1e24;
+    border: 1px solid #2e3540;
+    border-radius: 6px;
+    padding: 0.85rem 1rem;
+    font-size: 0.78rem;
+    overflow-x: auto;
+  }
+}
+
+/* ─── Lectures page ─────────────────────────────────── */
+
+.lecture-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+  margin-bottom: 2.25rem;
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.lecture-card {
+  background: #1e232b;
+  border: 1px solid #2e3540;
+  border-radius: 8px;
+  padding: 1.4rem 1.5rem;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+
+  &:hover {
+    border-color: #00adb5;
+    transform: translateY(-2px);
+  }
+
+  h3 {
+    font-size: 1.1rem;
+    color: #eceff1;
+    margin-top: 0.35rem;
+    margin-bottom: 0.55rem;
+  }
+
+  p {
+    color: #b0bac5;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 0.75rem;
+  }
+
+  ul {
+    color: #9aa5b4;
+    font-size: 0.85rem;
+    padding-left: 1.1rem;
+    margin-bottom: 0.85rem;
+
+    li {
+      margin-bottom: 0.25rem;
+    }
+  }
+}
+
+/* ─── Code page ─────────────────────────────────────── */
+
+.code-card {
+  background: #1e232b;
+  border: 1px solid #2e3540;
+  border-radius: 8px;
+  padding: 1.5rem 1.6rem;
+  margin-bottom: 1.75rem;
+}
+
+.code-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 1rem;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin: 1.25rem 0 1.75rem;
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.feature-item {
+  background: #1e232b;
+  border: 1px solid #2e3540;
+  border-radius: 6px;
+  padding: 1rem 1.15rem;
+
+  h4 {
+    font-family: $font-family-sans-serif;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: #00adb5;
+    margin-bottom: 0.35rem;
+  }
+
+  p {
+    font-size: 0.86rem;
+    color: #b0bac5;
+    margin-bottom: 0;
+  }
+}
+
+/* ─── Homepage Highlights ───────────────────────────── */
+
+.updates-list {
+  list-style: none;
+  padding-left: 0;
+
+  li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #2e3540;
+    font-size: 0.92rem;
+    color: #b0bac5;
+
+    &:last-child {
+      border-bottom: none;
+    }
+  }
+}
+
+.update-date {
+  font-family: 'Inter', monospace;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: #00adb5;
+  margin-right: 0.65rem;
+  white-space: nowrap;
+}
+
+/* Blockquotes */
+blockquote {
+  border-left: 3px solid #00adb5;
+  padding-left: 1rem;
+  color: #9aa5b4;
+  font-style: italic;
+}
+
+/* Code blocks */
+pre code {
+  color: #e6edf3;
 }

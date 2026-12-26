@@ -1,0 +1,90 @@
+---
+title: "Code"
+toc: false
+---
+
+```{=html}
+<p class="page-subtitle">Open-Source Software for Early-Universe Cosmology</p>
+```
+
+::: {.code-card}
+<span class="project-number">PYTHON LIBRARY · MIT LICENSE</span>
+
+### PrimordialPy
+
+A Python library for computing inflationary dynamics, primordial perturbation spectra, primordial black hole (PBH) abundance, and scalar-induced gravitational waves (SIGWs) for canonical single-field inflationary models.
+
+Built to connect theoretical model-building directly to cosmological observables: users simply define the inflationary potential $V(\phi)$ as a text string, and `PrimordialPy` handles symbolic differentiation, background integration, perturbation evolution, and observable predictions.
+
+::: {.code-actions}
+<a class="pub-badge" href="https://github.com/fpineda94/primordialpy" target="_blank" rel="noopener">GitHub Repository</a>
+<a class="pub-badge" href="https://arxiv.org/abs/2611.05566" target="_blank" rel="noopener">Paper (arXiv:2611.05566)</a>
+:::
+:::
+
+## Key Features
+
+::: {.feature-grid}
+
+::: {.feature-item}
+#### Symbolic Potential Input
+Define any canonical single-field potential $V(\phi)$ as a simple string expression, powered by `SymPy`.
+:::
+
+::: {.feature-item}
+#### Background Dynamics
+Numerically solves the Klein–Gordon and Friedmann equations using accurate ODE integrators.
+:::
+
+::: {.feature-item}
+#### Primordial Power Spectrum
+Evolves mode equations to compute the curvature power spectrum $\mathcal{P}_\zeta(k)$, spectral index $n_s$, and tensor-to-scalar ratio $r$.
+:::
+
+::: {.feature-item}
+#### PBHs & Induced Gravitational Waves
+Computes PBH mass fractions, observational constraints, and parallelized numerical integrals for scalar-induced gravitational waves (SIGWs).
+:::
+
+:::
+
+## Installation
+
+**Requirements:** Python $\ge 3.9$, `numpy`, `scipy`, `matplotlib`, `sympy`, `joblib`, `tqdm`.
+
+```bash
+git clone https://github.com/fpineda94/primordialpy.git
+cd primordialpy
+pip install -e .
+```
+
+## Quick Start
+
+```python
+from primordialpy.model import PotentialFunction
+from primordialpy.background import Background
+from primordialpy.perturbations import Perturbations
+
+# 1. Define a single-field inflationary potential as a string
+V_str = "0.5 * m**2 * phi**2"
+params = {"m": 5.9e-6}
+
+# 2. Initialize the model
+potential = PotentialFunction.function(V_str, param_values=params)
+```
+
+See the `examples/` folder in the [GitHub repository](https://github.com/fpineda94/primordialpy) for Jupyter notebooks covering standard models (such as Starobinsky and chaotic inflation), potentials with features for PBH generation, and comparisons with observational constraints.
+
+## Citation
+
+If you use `PrimordialPy` in your research, please cite the accompanying preprint and repository:
+
+```bibtex
+@article{Pineda:2026primordialpy,
+  author        = {Pineda, Flavio},
+  title         = {{PrimordialPy: A Python library for single-field inflation, primordial black holes, and scalar-induced gravitational waves}},
+  eprint        = {2611.05566},
+  archivePrefix = {arXiv},
+  year          = {2026}
+}
+```

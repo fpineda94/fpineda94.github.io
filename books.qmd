@@ -1,0 +1,51 @@
+---
+title: "Books"
+toc: false
+---
+
+```{=html}
+<p class="page-subtitle">Reading List &amp; Favorites</p>
+```
+
+A personal shelf of books across theoretical physics, philosophy, and everything else that keeps me curious outside of papers and equations.
+
+::: {.lecture-grid}
+
+::: {.lecture-card}
+<span class="project-number">PHYSICS &amp; COSMOLOGY</span>
+
+### Essential References
+
+Foundational texts that have shaped how I think about early-universe cosmology, quantum fields, and gravitation.
+
+- **Cosmology** — Daniel Baumann
+- **Modern Cosmology** — Scott Dodelson & Fabian Schmidt
+- **Quantum Fields in Curved Space** — N. D. Birrell & P. C. W. Davies
+- **An Introduction to Quantum Field Theory** — M. E. Peskin & D. V. Schroeder
+:::
+
+::: {.lecture-card}
+<span class="project-number">PHILOSOPHY &amp; REFLECTION</span>
+
+### Stoicism & Perspective
+
+Books on clarity, discipline, and staying grounded—always worth revisiting.
+
+- **Letters from a Stoic** — Seneca
+- **Meditations** — Marcus Aurelius
+- **The Dhammapada** — Classical Buddhist teachings
+:::
+
+:::
+
+## Currently Reading & Shelf Notes
+
+This list is a work in progress—I'll keep updating it with fiction, history, science essays, and brief thoughts on each book as I go.
+
+::: {.code-card}
+<span class="project-number">UP NEXT</span>
+
+### Want to Recommend a Book?
+
+Always open to good recommendations—especially philosophy, history, sci-fi, or offbeat physics books. Feel free to drop me a note at [fpineda@xanum.uam.mx](mailto:fpineda@xanum.uam.mx).
+:::

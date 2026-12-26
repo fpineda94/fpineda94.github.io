@@ -1,6 +1,6 @@
 project:
   type: website
-  resources: 
+  resources:
     - "CV-Flavio_Pineda.pdf"
     - "CNAME"
   output-dir: docs
@@ -8,29 +8,49 @@ project:
 website:
   title: Flavio Pineda
   site-url: "https://flaviopineda.com"
-  favicon: cmb_favicon.png
+  description: "Theoretical physicist working on early-universe cosmology, QFT in curved spacetime, inflation, primordial black holes, and gravitational waves."
+  favicon: favicon.png
   search: true
+  open-graph: true
+  twitter-card: true
   navbar:
     left:
       - href: index.qmd
         text: Home
       - href: research.qmd
         text: Research
+      - href: publications.qmd
+        text: Publications
       - href: lectures.qmd
         text: Lectures
       - href: code.qmd
         text: Code
-    right: 
+      - href: books.qmd
+        text: Books
+      - href: hobbies.qmd
+        text: Hobbies
+    right:
       - icon: github
         href: https://github.com/fpineda94
+        aria-label: GitHub
       - icon: envelope
-        href: mailto:fpineda@xanum.uam.mx 
+        href: mailto:fpineda@xanum.uam.mx
+        aria-label: Email
+  page-footer:
+    left: "© 2026 Flavio Pineda · Department of Physics, UAM-Iztapalapa"
+    right:
+      - icon: github
+        href: https://github.com/fpineda94
+        aria-label: GitHub
+      - icon: mortarboard-fill
+        href: https://inspirehep.net/authors/2838303
+        aria-label: INSPIRE-HEP
+      - icon: envelope
+        href: mailto:fpineda@xanum.uam.mx
+        aria-label: Email
 
 format:
   html:
     theme: [cosmo, custom.scss]
-    #   light: flatly
-    #   dark: darkly
-    # respect-user-color-scheme: true
-    # fontsize: 1.1em
+    html-math-method: mathjax
     toc: false

@@ -1,0 +1,90 @@
+---
+title: "Lectures"
+toc: false
+---
+
+```{=html}
+<p class="page-subtitle">Notes on Early-Universe Cosmology &amp; Quantum Field Theory</p>
+```
+
+A curated collection of self-contained lecture notes covering the theoretical foundations of my research—from canonical quantization of scalar fields to cosmological perturbation theory, Einstein–Boltzmann equations, and inflation.
+
+::: {.lecture-grid}
+
+::: {.lecture-card}
+<span class="project-number">NOTES 01</span>
+
+### Quantum Field Theory of a Scalar Field
+
+From classical field equations to canonical quantization in Minkowski and curved spacetimes, establishing the tools needed for early-universe particle production and primordial fluctuations.
+
+- Klein–Gordon action, symmetries, and Noether currents
+- Canonical quantization, mode expansions, and commutators
+- Vacuum states, propagators, and time-ordered correlators
+- Scalar fields in FLRW spacetime and Bogoliubov transformations
+
+::: {.project-tags}
+[QFT]{.tag} [Curved Spacetime]{.tag} [Coming Soon]{.tag .tag-active}
+:::
+:::
+
+::: {.lecture-card}
+<span class="project-number">NOTES 02</span>
+
+### Einstein–Boltzmann Equations
+
+Linearized dynamics of coupled matter and radiation in an expanding universe, connecting primordial initial conditions to the Cosmic Microwave Background (CMB) and large-scale structure.
+
+- Phase-space distribution functions and the Liouville operator
+- Collision terms: Compton scattering and Thomson limit
+- Boltzmann hierarchy for photons, baryons, CDM, and neutrinos
+- Tight-coupling approximation and acoustic oscillations
+
+::: {.project-tags}
+[CMB]{.tag} [Boltzmann Hierarchy]{.tag} [Coming Soon]{.tag .tag-active}
+:::
+:::
+
+::: {.lecture-card}
+<span class="project-number">NOTES 03</span>
+
+### Cosmological Perturbation Theory
+
+A systematic treatment of scalar, vector, and tensor perturbations around a homogeneous and isotropic FLRW background, focusing on gauge-invariant observables.
+
+- Scalar–vector–tensor (SVT) decomposition of metric perturbations
+- Coordinate transformations and gauge invariance
+- Comoving curvature perturbation $\mathcal{R}$ and uniform-density $\zeta$
+- Mukhanov–Sasaki equation and primordial power spectra
+
+::: {.project-tags}
+[Perturbations]{.tag} [Mukhanov–Sasaki]{.tag} [Coming Soon]{.tag .tag-active}
+:::
+:::
+
+::: {.lecture-card}
+<span class="project-number">NOTES 04</span>
+
+### Inflation
+
+Theoretical framework and observational predictions of cosmic inflation, covering both standard single-field slow-roll dynamics and multi-field extensions.
+
+- Classical problems of Hot Big Bang cosmology and the inflationary solution
+- Slow-roll approximation and the number of $e$-folds $N$
+- Single-field perturbations: scalar spectral index $n_s$ and tensor-to-scalar ratio $r$
+- Multi-field trajectories, isocurvature modes, and primordial non-Gaussianities
+
+::: {.project-tags}
+[Inflation]{.tag} [Slow-Roll]{.tag} [Coming Soon]{.tag .tag-active}
+:::
+:::
+
+:::
+
+## Teaching Experience
+
+**Assistant Professor · Department of Physics, UAM-Iztapalapa** (2017 – 2020)  
+Designed and delivered lectures for 10+ undergraduate physics courses, including Classical Mechanics, Electromagnetism, and Quantum Mechanics.
+
+**Online Physics Tutor** (2023 – 2024)  
+Tailored instruction in General Relativity, Cosmology, and Quantum Field Theory for undergraduate students (Complutense University of Madrid).

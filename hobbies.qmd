@@ -1,0 +1,62 @@
+---
+title: "Hobbies"
+toc: false
+---
+
+```{=html}
+<p class="page-subtitle">Beyond Equations &amp; Spacetime</p>
+```
+
+A small corner of my website dedicated to the things I enjoy when I step away from the blackboard and the terminal.
+
+::: {.lecture-grid}
+
+::: {.lecture-card}
+<span class="project-number">01</span>
+
+### Reading & Ideas
+
+Whether it's philosophy, history, or a good novel, I enjoy slow reading that pulls me out of technical thinking and gives me a different perspective.
+
+::: {.project-tags}
+[Philosophy]{.tag} [Non-Fiction]{.tag} [Classics]{.tag}
+:::
+:::
+
+::: {.lecture-card}
+<span class="project-number">02</span>
+
+### Coding & Tinkering
+
+Beyond research software like [PrimordialPy](code.qmd), I enjoy building small scripts, experimenting with visualizations, and polishing personal projects like this website.
+
+::: {.project-tags}
+[Python]{.tag} [Visualization]{.tag} [Open Source]{.tag}
+:::
+:::
+
+::: {.lecture-card}
+<span class="project-number">03</span>
+
+### Outdoors & Unplugging
+
+Time away from screens—good walks, quiet mornings, and exploring new places—is usually where the best ideas (and the best resets) happen.
+
+::: {.project-tags}
+[Walking]{.tag} [Travel]{.tag} [Coffee]{.tag}
+:::
+:::
+
+::: {.lecture-card}
+<span class="project-number">04</span>
+
+### Music & Everyday Rituals
+
+A section waiting to be filled with favorite playlists, films, games, or whatever else catches my attention lately.
+
+::: {.project-tags}
+[Music]{.tag} [Movies]{.tag} [Work in Progress]{.tag .tag-active}
+:::
+:::
+
+:::
